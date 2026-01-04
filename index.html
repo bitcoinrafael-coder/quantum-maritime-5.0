@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quantum-AI Maritime Revolution: Transformasi Digital Industri Pelayaran 5.0 | Rafael Sukirno, CE</title>
+  <meta name="description" content="Penelitian komprehensif oleh Rafael Sukirno, CE - Marine Consultant, Technical Manager & IPO Advisory: Revolusi teknologi kuantum, AI, dan high voltage untuk maritim masa depan di Indonesia.">
+  
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><text y='18' font-size='18'>🚢</text></svg>">
+
+  <style>
+    :root {
+      --bg-light: #ffffff;
+      --text-light: #1f2937;
+      --bg-dark: #0f172a;
+      --text-dark: #f1f5f9;
+      --primary: #2563eb;
+      --primary-dark: #1e40af;
+      --primary-light: #dbeafe;
+      --accent: #7c3aed;
+      --accent-light: #ede9fe;
+      --success: #16a34a;
+      --success-light: #dcfce7;
+      --warning: #d97706;
+      --warning-light: #ffedd5;
+      --danger: #dc2626;
+      --danger-light: #fee2e2;
+      --gray-50: #f9fafb;
+      --gray-100: #f3f4f6;
+      --gray-200: #e5e7eb;
+      --gray-300: #d1d5db;
+      --gray-700: #374151;
+      --gray-800: #1f2937;
+      --gray-900: #111827;
+      --border-light: #e5e7eb;
+      --border-dark: #334155;
+      --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+      --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.7;
+      color: var(--text-light);
+      background-color: var(--bg-light);
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    body.dark {
+      color: var(--text-dark);
+      background-color: var(--bg-dark);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Header & Navigation */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-light);
+      box-shadow: var(--shadow);
+    }
+
+    body.dark header {
+      background: rgba(15, 23, 42, 0.95);
+      border-color: var(--border-dark);
+    }
+
+    .header-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 0;
+    }
+
+    .logo {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .logo:hover {
+      transform: scale(1.05);
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .logo-main {
+      font-size: 1.125rem;
+      font-weight: 700;
+    }
+
+    .logo-sub {
+      font-size: 0.75rem;
+      font-weight: 400;
+      opacity: 0.8;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--gray-700);
+      font-weight: 500;
+      transition: color 0.2s;
+      position: relative;
+    }
+
+    body.dark .nav-links a {
+      color: var(--gray-300);
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--primary);
+      transition: width 0.3s;
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a.active::after {
+      width: 100%;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--primary);
+    }
+
+    body.dark .nav-links a:hover,
+    body.dark .nav-links a.active {
+      color: #60a5fa;
+    }
+
+    .header-actions {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    .theme-toggle, .menu-toggle {
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+      padding: 0.5rem;
+      border-radius: 0.5rem;
+      transition: background-color 0.2s;
+    }
+
+    .theme-toggle:hover, .menu-toggle:hover {
+      background: var(--gray-100);
+    }
+
+    body.dark .theme-toggle:hover,
+    body.dark .menu-toggle:hover {
+      background: var(--gray-800);
+    }
+
+    .menu-toggle {
+      display: none;
+    }
+
+    .mobile-menu {
+      display: none;
+      flex-direction: column;
+      gap: 0.5rem;
+      padding: 1rem 0;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+    }
+
+    .mobile-menu.active {
+      max-height: 500px;
+    }
+
+    .mobile-menu a {
+      padding: 0.75rem 1rem;
+      color: var(--gray-700);
+      text-decoration: none;
+      border-radius: 0.5rem;
+      transition: background-color 0.2s;
+    }
+
+    body.dark .mobile-menu a {
+      color: var(--gray-300);
+    }
+
+    .mobile-menu a:hover {
+      background: var(--gray-100);
+    }
+
+    body.dark .mobile-menu a:hover {
+      background: var(--gray-800);
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 50%, #bfdbfe 100%);
+      padding: 8rem 0 5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    body.dark .hero {
+      background: linear-gradient(135deg, #1e293b 0%, #0f172a 50%, #020617 100%);
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="1" fill="rgba(37,99,235,0.1)"/></svg>') repeat;
+      opacity: 0.3;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1.5rem;
+      font-weight: 800;
+      line-height: 1.2;
+      background: linear-gradient(135deg, #2563eb 0%, #7c3aed 50%, #ec4899 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: gradientShift 3s ease infinite;
+    }
+
+    @keyframes gradientShift {
+      0%, 100% {
+        background-position: 0% 50%;
+      }
+      50% {
+        background-position: 100% 50%;
+      }
+    }
+
+    body.dark .hero h1 {
+      background: linear-gradient(135deg, #60a5fa 0%, #a78bfa 50%, #f472b6 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      background-size: 200% 200%;
+      animation: gradientShift 3s ease infinite;
+    }
+
+    .hero .subtitle {
+      font-size: 1.25rem;
+      max-width: 800px;
+      margin: 0 auto 2rem;
+      color: var(--gray-700);
+      line-height: 1.8;
+    }
+
+    body.dark .hero .subtitle {
+      color: var(--gray-300);
+    }
+
+    .hero .author {
+      font-size: 1.125rem;
+      color: var(--primary);
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      align-items: center;
+    }
+
+    .author-name {
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+
+    .author-titles {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      justify-content: center;
+      margin-top: 0.25rem;
+    }
+
+    .author-badge {
+      background: var(--primary);
+      color: white;
+      padding: 0.375rem 0.75rem;
+      border-radius: 1.5rem;
+      font-size: 0.875rem;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.375rem;
+      box-shadow: 0 2px 8px rgba(37, 99, 235, 0.3);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    body.dark .author-badge {
+      background: #1e40af;
+      box-shadow: 0 2px 8px rgba(96, 165, 250, 0.3);
+    }
+
+    .author-badge:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.4);
+    }
+
+    .author-location {
+      font-size: 0.9rem;
+      color: var(--gray-700);
+      font-weight: 500;
+      margin-top: 0.5rem;
+    }
+
+    body.dark .author-location {
+      color: var(--gray-400);
+    }
+
+    body.dark .hero .author {
+      color: #60a5fa;
+    }
+
+    .hero-stats {
+      display: flex;
+      justify-content: center;
+      gap: 3rem;
+      flex-wrap: wrap;
+      margin-top: 2rem;
+    }
+
+    .stat-item {
+      text-align: center;
+      padding: 1rem;
+      background: rgba(255, 255, 255, 0.5);
+      backdrop-filter: blur(10px);
+      border-radius: 1rem;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      transition: all 0.3s ease;
+    }
+
+    body.dark .stat-item {
+      background: rgba(30, 41, 59, 0.5);
+      border-color: rgba(148, 163, 184, 0.2);
+    }
+
+    .stat-item:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 16px rgba(37, 99, 235, 0.2);
+    }
+
+    .stat-number {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: var(--primary);
+      display: block;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    body.dark .stat-number {
+      background: linear-gradient(135deg, #60a5fa, #a78bfa);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .stat-label {
+      font-size: 0.875rem;
+      color: var(--gray-700);
+      margin-top: 0.25rem;
+    }
+
+    body.dark .stat-label {
+      color: var(--gray-300);
+    }
+
+    /* Section Styling */
+    section {
+      padding: 5rem 0;
+      scroll-margin-top: 80px;
+    }
+
+    section:nth-child(even) {
+      background: var(--gray-50);
+    }
+
+    body.dark section:nth-child(even) {
+      background: var(--gray-900);
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .section-number {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: white;
+      padding: 0.375rem 1rem;
+      border-radius: 2rem;
+      font-size: 0.875rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+      letter-spacing: 1px;
+    }
+
+    .section-title {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      font-weight: 700;
+      color: var(--text-light);
+    }
+
+    body.dark .section-title {
+      color: var(--text-dark);
+    }
+
+    .section-description {
+      font-size: 1.125rem;
+      color: var(--gray-700);
+      max-width: 800px;
+      margin: 0 auto;
+      line-height: 1.8;
+    }
+
+    body.dark .section-description {
+      color: var(--gray-300);
+    }
+
+    /* Card Grid */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 2rem;
+      margin: 3rem 0;
+    }
+
+    .card {
+      border: 1px solid var(--border-light);
+      border-radius: 1rem;
+      padding: 2rem;
+      background: white;
+      box-shadow: var(--shadow);
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(90deg, var(--primary), var(--accent));
+      transform: scaleX(0);
+      transition: transform 0.3s ease;
+    }
+
+    body.dark .card {
+      background: #1e293b;
+      border-color: var(--border-dark);
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    }
+
+    .card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .card-icon {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      display: block;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+
+    .card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    body.dark .card h3 {
+      color: #60a5fa;
+    }
+
+    .card h4 {
+      font-size: 1.25rem;
+      margin: 1.5rem 0 0.75rem;
+      color: var(--gray-800);
+      font-weight: 600;
+    }
+
+    body.dark .card h4 {
+      color: var(--gray-200);
+    }
+
+    .card p {
+      color: var(--gray-700);
+      margin-bottom: 1rem;
+      line-height: 1.7;
+    }
+
+    body.dark .card p {
+      color: var(--gray-300);
+    }
+
+    .card ul {
+      margin: 1rem 0;
+      padding-left: 1.5rem;
+    }
+
+    .card li {
+      color: var(--gray-700);
+      margin-bottom: 0.5rem;
+      line-height: 1.7;
+    }
+
+    body.dark .card li {
+      color: var(--gray-300);
+    }
+
+    /* Highlight Boxes */
+    .highlight-box {
+      padding: 1.5rem;
+      border-left: 4px solid var(--primary);
+      margin: 2rem 0;
+      border-radius: 0 0.75rem 0.75rem 0;
+      background: var(--primary-light);
+    }
+
+    body.dark .highlight-box {
+      background: rgba(37, 99, 235, 0.1);
+      color: var(--text-dark);
+    }
+
+    .highlight-box.success {
+      border-left-color: var(--success);
+      background: var(--success-light);
+    }
+
+    body.dark .highlight-box.success {
+      background: rgba(22, 163, 74, 0.1);
+    }
+
+    .highlight-box.warning {
+      border-left-color: var(--warning);
+      background: var(--warning-light);
+    }
+
+    body.dark .highlight-box.warning {
+      background: rgba(217, 119, 6, 0.1);
+    }
+
+    .highlight-box.danger {
+      border-left-color: var(--danger);
+      background: var(--danger-light);
+    }
+
+    body.dark .highlight-box.danger {
+      background: rgba(220, 38, 38, 0.1);
+    }
+
+    .highlight-box.accent {
+      border-left-color: var(--accent);
+      background: var(--accent-light);
+    }
+
+    body.dark .highlight-box.accent {
+      background: rgba(124, 58, 237, 0.1);
+    }
+
+    .highlight-box strong {
+      display: block;
+      margin-bottom: 0.75rem;
+      font-size: 1.125rem;
+      color: var(--gray-900);
+    }
+
+    body.dark .highlight-box strong {
+      color: var(--gray-100);
+    }
+
+    .highlight-box ul {
+      margin-top: 0.75rem;
+      padding-left: 1.5rem;
+    }
+
+    .highlight-box li {
+      margin-bottom: 0.5rem;
+      line-height: 1.6;
+    }
+
+    /* Citations */
+    .citation {
+      font-size: 0.875rem;
+      color: var(--primary);
+      background: var(--primary-light);
+      padding: 0.25rem 0.5rem;
+      border-radius: 0.375rem;
+      display: inline-block;
+      margin: 0 0.25rem;
+      text-decoration: none;
+      transition: background-color 0.2s;
+    }
+
+    body.dark .citation {
+      color: #60a5fa;
+      background: rgba(37, 99, 235, 0.2);
+    }
+
+    .citation:hover {
+      background: #93c5fd;
+      color: white;
+    }
+
+    body.dark .citation:hover {
+      background: var(--primary);
+    }
+
+    /* Internal Links */
+    .internal-link {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+      border-bottom: 2px dashed var(--primary);
+      transition: border-color 0.2s;
+    }
+
+    body.dark .internal-link {
+      color: #60a5fa;
+      border-bottom-color: #60a5fa;
+    }
+
+    .internal-link:hover {
+      border-bottom-style: solid;
+    }
+
+    /* Data Tables */
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 2rem 0;
+      background: white;
+      border-radius: 0.75rem;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    body.dark .data-table {
+      background: #1e293b;
+    }
+
+    .data-table th {
+      background: var(--primary);
+      color: white;
+      padding: 1rem;
+      text-align: left;
+      font-weight: 600;
+    }
+
+    .data-table td {
+      padding: 1rem;
+      border-bottom: 1px solid var(--border-light);
+      color: var(--gray-700);
+    }
+
+    body.dark .data-table td {
+      border-bottom-color: var(--border-dark);
+      color: var(--gray-300);
+    }
+
+    .data-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .data-table tr:hover {
+      background: var(--gray-50);
+    }
+
+    body.dark .data-table tr:hover {
+      background: var(--gray-800);
+    }
+
+    /* Timeline */
+    .timeline {
+      position: relative;
+      padding: 2rem 0;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: var(--primary);
+      transform: translateX(-50%);
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 3rem;
+      display: flex;
+      align-items: center;
+    }
+
+    .timeline-item:nth-child(odd) {
+      flex-direction: row;
+    }
+
+    .timeline-item:nth-child(even) {
+      flex-direction: row-reverse;
+    }
+
+    .timeline-content {
+      width: 45%;
+      padding: 1.5rem;
+      background: white;
+      border-radius: 0.75rem;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border-light);
+    }
+
+    body.dark .timeline-content {
+      background: #1e293b;
+      border-color: var(--border-dark);
+    }
+
+    .timeline-marker {
+      width: 20px;
+      height: 20px;
+      background: var(--primary);
+      border-radius: 50%;
+      border: 4px solid white;
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 1;
+    }
+
+    body.dark .timeline-marker {
+      border-color: var(--bg-dark);
+    }
+
+    .timeline-year {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+    }
+
+    /* Footer */
+    footer {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: var(--gray-300);
+      padding: 3rem 0 2rem;
+      position: relative;
+    }
+
+    footer::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--primary), transparent);
+    }
+
+    body.dark footer {
+      background: linear-gradient(135deg, #020617 0%, #0f172a 100%);
+    }
+
+    .footer-content {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .footer-section h3 {
+      color: white;
+      margin-bottom: 1rem;
+      font-size: 1.125rem;
+    }
+
+    .footer-section p,
+    .footer-section a {
+      color: var(--gray-300);
+      text-decoration: none;
+      display: block;
+      margin-bottom: 0.5rem;
+      transition: color 0.2s;
+    }
+
+    .footer-section a:hover {
+      color: var(--primary);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--gray-700);
+      padding-top: 2rem;
+      text-align: center;
+    }
+
+    .scroll-to-top {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      background: var(--primary);
+      color: white;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      cursor: pointer;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s, transform 0.3s;
+      box-shadow: var(--shadow-lg);
+      z-index: 999;
+    }
+
+    .scroll-to-top.visible {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .scroll-to-top:hover {
+      transform: translateY(-4px);
+    }
+
+    /* Responsive */
+    @media (max-width: 968px) {
+      .nav-links {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .mobile-menu {
+        display: flex;
+      }
+
+      .hero h1 {
+        font-size: 2rem;
+      }
+
+      .hero .subtitle {
+        font-size: 1rem;
+      }
+
+      .author-name {
+        font-size: 1.125rem;
+      }
+
+      .author-badge {
+        font-size: 0.75rem;
+        padding: 0.25rem 0.5rem;
+      }
+
+      .author-badge svg {
+        width: 12px;
+        height: 12px;
+      }
+
+      .author-location {
+        font-size: 0.8rem;
+      }
+
+      .section-title {
+        font-size: 2rem;
+      }
+
+      .timeline::before {
+        left: 20px;
+      }
+
+      .timeline-item {
+        flex-direction: row !important;
+      }
+
+      .timeline-content {
+        width: calc(100% - 60px);
+        margin-left: 60px;
+      }
+
+      .timeline-marker {
+        left: 20px;
+      }
+
+      .card-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-stats {
+        gap: 1.5rem;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding: 6rem 0 3rem;
+      }
+
+      section {
+        padding: 3rem 0;
+      }
+
+      .scroll-to-top {
+        bottom: 1rem;
+        right: 1rem;
+        width: 40px;
+        height: 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <div class="logo" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+          <span style="font-size: 1.5rem;">⚓</span>
+          <div class="logo-text">
+            <span class="logo-main">Maritime 5.0</span>
+            <span class="logo-sub">Quantum × AI × HV</span>
+          </div>
+        </div>
+        <nav class="nav-links">
+          <a href="#pendahuluan">Pendahuluan</a>
+          <a href="#quantum-iot">Quantum-IoT</a>
+          <a href="#ai-automation">AI & Automasi</a>
+          <a href="#mhv-systems">Sistem MHV</a>
+          <a href="#integrasi">Integrasi</a>
+          <a href="#tantangan">Tantangan</a>
+          <a href="#kesimpulan">Kesimpulan</a>
+        </nav>
+        <div class="header-actions">
+          <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+          <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+        </div>
+      </div>
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="#pendahuluan">Pendahuluan</a>
+        <a href="#quantum-iot">Quantum-IoT</a>
+        <a href="#ai-automation">AI & Automasi</a>
+        <a href="#mhv-systems">Sistem MHV</a>
+        <a href="#integrasi">Integrasi</a>
+        <a href="#tantangan">Tantangan</a>
+        <a href="#kesimpulan">Kesimpulan</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Revolusi Maritim Quantum-AI: Transformasi Digital Pelayaran Masa Depan</h1>
+        <p class="subtitle">Konvergensi teknologi kuantum, kecerdasan buatan, dan sistem high voltage untuk menciptakan ekosistem maritim yang otonom, berkelanjutan, dan efisien di era Industry 5.0</p>
+        
+        <div class="author">
+          <span class="author-name">Rafael Sukirno, CE</span>
+          <div class="author-titles">
+            <span class="author-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                <line x1="12" y1="22.08" x2="12" y2="12"/>
+              </svg>
+              Marine Consultant
+            </span>
+            <span class="author-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+              </svg>
+              Technical Manager
+            </span>
+            <span class="author-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="12" y1="1" x2="12" y2="23"/>
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+              </svg>
+              IPO Advisory
+            </span>
+          </div>
+          <div class="author-location">
+            🏢 The Survive Maritime, Edu-tech | 📍 Surabaya, Indonesia
+          </div>
+        </div>
+        
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">35%</span>
+            <span class="stat-label">Pengurangan Emisi CO₂</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">20%</span>
+            <span class="stat-label">Efisiensi Operasional</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">7</span>
+            <span class="stat-label">Pilar Teknologi</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">30+</span>
+            <span class="stat-label">Referensi Ilmiah</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pendahuluan -->
+  <section id="pendahuluan">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">01</span>
+        <h2 class="section-title">Pendahuluan</h2>
+        <p class="section-description">Memahami konteks, latar belakang, dan tujuan penelitian integrasi teknologi maritim masa depan</p>
+      </div>
+
+      <div class="card">
+        <span class="card-icon">🎯</span>
+        <h3>Latar Belakang dan Konteks Penelitian</h3>
+        <p>Industri maritim global sedang mengalami transformasi paradigmatik menuju era <strong>Maritime Industry 5.0</strong>, yang menekankan pada kolaborasi harmonis antara manusia, mesin cerdas, dan sistem otonom. Penelitian ini merupakan studi komprehensif yang menggabungkan empat pilar teknologi utama untuk menciptakan ekosistem maritim yang revolusioner.</p>
+        
+        <h4>🔬 Empat Pilar Utama Penelitian</h4>
+        <p><strong>1. Automasi & Kecerdasan Buatan (AI):</strong> Sistem pengambilan keputusan otonom yang memanfaatkan <em>machine learning</em>, <em>deep learning</em>, dan <em>reinforcement learning</em> untuk navigasi, prediksi cuaca, optimasi rute, dan manajemen operasional kapal tanpa intervensi manusia. Sistem ini mampu belajar dari pola historis dan beradaptasi dengan kondisi dinamis di laut.<a class="citation" href="https://www.mdpi.com/2076-3417/15/9/4986" target="_blank">[13]</a></p>
+
+        <p><strong>2. Teknologi Kuantum:</strong> Mencakup tiga dimensi utama: (a) <em>Komputasi Kuantum</em> untuk optimasi logistik dan perencanaan rute dengan kompleksitas eksponensial, (b) <em>Sensor Kuantum</em> untuk navigasi presisi tinggi tanpa ketergantungan pada GPS, dan (c) <em>Quantum Key Distribution (QKD)</em> untuk komunikasi data yang tidak dapat diretas berdasarkan prinsip mekanika kuantum.<a class="citation" href="https://www.ibm.com/thought-leadership/institute-business-value/en-us/report/quantum-logistics" target="_blank">[1]</a></p>
+
+        <p><strong>3. Sistem Marine High Voltage (MHV):</strong> Infrastruktur kelistrikan berdaya tinggi (>1 kV AC) yang menjadi tulang punggung kapal listrik, sistem propulsi elektrik, dan pelabuhan hijau (<em>green ports</em>). MHV memungkinkan penggunaan energi terbarukan, pengurangan emisi drastis, dan efisiensi operasional yang signifikan.<a class="citation" href="https://www.mdpi.com/2077-1312/12/2/322" target="_blank">[21]</a></p>
+
+        <p><strong>4. Integrasi Holistik dalam Industry 5.0:</strong> Mengintegrasikan ketiga pilar di atas dalam arsitektur sistem terpadu yang bersifat <em>cyber-physical</em>,
